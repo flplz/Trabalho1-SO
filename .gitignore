@@ -1,0 +1,8 @@
+# binário compilado
+scheduler
+*.o
+*.out
+
+# saídas de teste (geradas ao rodar o programa)
+saida.txt
+saida*.txt
